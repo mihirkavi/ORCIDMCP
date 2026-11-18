@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orcid": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--script", "./server/orcid_mcp.py"]
+    }
+  }
+}
