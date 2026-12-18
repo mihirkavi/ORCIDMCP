@@ -1,6 +1,6 @@
 # orcid-mcp
 
-An MCP server that lets Claude, Codex and other MCP clients look up researchers on [ORCID](https://orcid.org). It can find a person's ORCID iD, read their public profile, affiliations and works, find who authored a DOI, and validate iDs before you put them into paper metadata (for example with [zenodo-mcp](https://github.com/mihirkavi/zenodo-mcp)).
+An MCP server that lets Claude, Codex and other MCP clients look up researchers on [ORCID](https://orcid.org). It can find a person's ORCID iD, read their public profile, affiliations and works, find who authored a DOI, and validate iDs before you put them into paper metadata (for example with [zenodo-mcp](https://github.com/mihirkavi/ZenodoMCP)).
 
 It uses the free ORCID **Public API** and is **read-only**.
 
@@ -23,7 +23,7 @@ Requirements: macOS (secrets go in the Keychain) or any OS with environment vari
 1. Register a free public API client at <https://orcid.org/developer-tools>. You get a client id (`APP-…`) and a client secret.
 2. Store the credentials:
    ```sh
-   git clone https://github.com/mihirkavi/orcid-mcp && cd orcid-mcp
+   git clone https://github.com/mihirkavi/ORCIDMCP && cd ORCIDMCP
    scripts/orcid-setup-credentials --client-id APP-XXXXXXXXXXXXXXXX   # hidden prompt for the secret, then verifies
    scripts/orcid-setup-credentials --status
    ```

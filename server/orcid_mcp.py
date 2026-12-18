@@ -55,7 +55,7 @@ def orcid_status() -> dict:
     st = oc.credential_status()
     out = {"environment": "sandbox" if oc.is_sandbox() else "production", "api": oc.hosts()[1], **st}
     if not st.get("secret_stored"):
-        out["fix"] = "Run `~/Projects/orcid-mcp/scripts/orcid-setup-credentials` (hidden prompt, macOS Keychain)."
+        out["fix"] = "Run `~/Projects/ORCID MCP/scripts/orcid-setup-credentials` (hidden prompt, macOS Keychain)."
         return out
     try:
         client().get("expanded-search/", {"q": "orcid:0000-0002-1825-0097", "rows": 1})

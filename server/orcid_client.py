@@ -19,7 +19,7 @@ from typing import Any
 SECRET_SERVICE = "orcid-client-secret"
 TOKEN_SERVICE = "orcid-read-public-token"
 CLIENT_ID_SERVICE = "orcid-client-id"
-USER_AGENT = "orcid-mcp/0.1 (+https://github.com/mihirkavi/orcid-mcp)"
+USER_AGENT = "orcid-mcp/0.1 (+https://github.com/mihirkavi/ORCIDMCP)"
 TIMEOUT = 30
 ORCID_RE = re.compile(r"(\d{4}-\d{4}-\d{4}-\d{3}[\dX])")
 
